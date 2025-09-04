@@ -1,2 +1,8 @@
 # JSiegel0516.github.io
-Website for my personal Github
+
+# Introduce ONE selected “Dataset” from the [awesome-datascience] GitHub
+The Dataset I will be selecting is GHDx, which can be accessed [here](https://ghdx.healthdata.org/). As a long-term goal, I have always been interested in combining technology with healthcare. More importantly, utilizing Machine Learning and Data Science to create the appropriate diagnostics in hopes that it will eventually make the cost of healthcare cheaper in the United States. I believe that working with this dataset will help me gain a better understanding of real-world statistics and applications of healthcare in the United States. The website itself has various datasets related to health, population, Blood type, Causes of death etc. The user can filter datasets they are interested based on type, country of interest, and lastly series and systems. For instance, I went to countries, selected the United States, and found a dataset on “United States National Survey on Drug Use and Health 2023” 
+
+# Introduce ONE selected “free-data-science-book” with its URL and author/institute
+The Textbook I’ve selected is [Deep Learning by Ian Goodfellow, Yoshua Bengio, and Aaron Courville](https://www.deeplearningbook.org/). The reason why I am interested in this book is because of my experience with pattern recognition and detection using a convoluted neural network. I originally had a project where people could show sign language gestures to the camera, and the output would be text. I want to learn more about Deep learning and enhance it for a future project I had in mind, where a user can upload xrays and from there on the CNN can detect cancer, broken bones, fractures, and anything else that may stand out in an xray. 
+
